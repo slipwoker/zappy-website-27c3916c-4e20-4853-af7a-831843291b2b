@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ניקוי רכבים עד הבית בצורה המקצועית ביותר! שטיפה של מלאכים מגיעה אליך, חוסכת לך זמן ומעניקה תוצאות מדהימות. הזמן עכשיו וגלה את ההבדל.
+
+### שירותים
+https://example.com/services
+מדיטיילינג מלא ועד ניקוי פנים מעמיק — השירותים שלנו מגיעים עד אליך. גלה את מגוון חבילות ניקוי הרכב שלנו ובחר את מה שמתאים לך בדיוק.
+
+### אודות
+https://example.com/about
+הכירו את הצוות שהפך ניקוי רכב עד הבית לאמנות. מקצועיות, אמינות ותשוקה לפרטים הקטנים — זה מה שמייחד אותנו. קראו את הסיפור שלנו ותבינו למה לקוחות חוזרים.
+
+### צור קשר
+https://example.com/contact
+רוצה שנגיע לניקוי הרכב שלך עד הבית? צור קשר עכשיו ונתאם מועד שנוח לך. שירות ניקוי רכבים בבית שמתחיל בשיחה אחת פשוטה — אנחנו כאן בשבילך.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
